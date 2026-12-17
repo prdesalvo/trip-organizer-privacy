@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy for Pin and Plot
 
-_Last updated: November 13, 2026_
+_Last updated: December 17, 2026_
 
 Pin and Plot is built so that your trips belong to you. The developer does not collect, store, sell, or share any of your information, and cannot see your trips.
 
@@ -80,17 +80,23 @@ assistant's menu. It is off by default. Before turning it on, the app explains
 what will be sent and requires you to choose Turn On. The setting applies only to the
 device where you enable it; you can turn it off at any time.
 
-When enabled, the trip assistant, trip overviews, day summaries, supported trip,
-ticket and place-list imports, and requested packing suggestions can send the
-content they need to Apple's Private Cloud Compute. Depending on the feature,
-this includes your question and conversation; the trip's stays, journeys,
-places, day plans, to-dos and notes; traveler information; your configured home
-base; available weather and place-search results; or the text you import.
-Packing suggestions use the trip, forecast and the saved packing items available
-to its travelers, including item names, categories, tags, notes, owners, owner
-notes, saved and past quantities, and usage history. Suggestions run only when
-you ask, and you review them before adding items. Receipt reads, packing-list
-imports and standalone stay-confirmation reads remain on device.
+If you turn on Private Cloud Compute, trip chat, trip overviews, day
+summaries, supported trip, ticket and place-list imports, and packing
+suggestions can send Apple the information needed for your request. This
+can include your conversation, itinerary, notes, traveler details, expenses
+and splits, trip packing list, home base, weather, place-search results
+and imported text.
+
+Scanning a receipt in Expenses, importing a list in Packing and reading a
+standalone stay confirmation use the on-device model. If you share those
+same documents in trip chat or a general trip import, their text can go to
+Apple through Private Cloud Compute. This also applies to text extracted
+from photos, screenshots and files.
+
+When you ask for packing suggestions, the app can send your trip, forecast
+and the saved packing items available to your travelers, including item names,
+categories, tags, notes, owners, owner notes, saved and past quantities, and
+usage history. You review suggestions before adding items.
 
 Apple states that data processed by Private Cloud Compute is used only to
 fulfill the request, is not stored and is not accessible to Apple. The
