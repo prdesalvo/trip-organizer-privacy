@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy for Pin and Plot
 
-_Last updated: December 17, 2026_
+_Last updated: December 26, 2026_
 
 Pin and Plot is built so that your trips belong to you. The developer does not collect, store, sell, or share any of your information, and cannot see your trips.
 
@@ -67,6 +67,26 @@ approximate visit time. That saved place follows the trip's normal sync,
 sharing, export and Apple Intelligence settings. Deleting raw history does
 not delete places already saved to the trip. Renaming a private stop does not
 rename a place previously saved to the trip.
+
+## Trips in Mail
+
+On iPhone and iPad, you can give an optional shortcut permission to search
+Apple Mail for travel confirmations. You can run it yourself or set it to
+run when you open Pin and Plot. For each match, the shortcut passes the
+subject, date received and available message text to Pin and Plot. This
+can include earlier messages quoted in a reply. Attachments stay in Mail.
+
+Pin and Plot groups messages by trip on your device. It keeps pending
+messages in a protected file on that device, excluded from backups. When
+the inbox loads, it drops messages first saved 90 days ago or earlier.
+Adding or dismissing a message removes it from the inbox and leaves a
+digital fingerprint on your device to prevent repeat suggestions.
+These actions leave the original email in Apple Mail.
+
+When you choose Review, Pin and Plot uses the selected emails to prepare
+a trip import. If you have turned on Private Cloud Compute, the selected
+email text can go to Apple for that step, before you decide what to add.
+Details you add to a trip follow that trip's iCloud and sharing settings.
 
 ## Apple Intelligence and Optional Private Cloud Compute
 
