@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy for Pin and Plot
 
-_Last updated: December 26, 2026_
+_Last updated: December 31, 2026_
 
 Pin and Plot is built so that your trips belong to you. The developer does not collect, store, sell, or share any of your information, and cannot see your trips.
 
@@ -76,17 +76,23 @@ run when you open Pin and Plot. For each match, the shortcut passes the
 subject, date received and available message text to Pin and Plot. This
 can include earlier messages quoted in a reply. Attachments stay in Mail.
 
-Pin and Plot groups messages by trip on your device. It keeps pending
-messages in a protected file on that device, excluded from backups. When
+Pin and Plot groups messages by trip on your device. While the app is open, it
+also prepares suggested trips from them using the on-device model, before
+you choose Review. It looks up the places, addresses and airports named in
+those emails with Apple Maps. It keeps pending messages and the details it
+prepared in a protected file on that device, excluded from backups. When
 the inbox loads, it drops messages first saved 90 days ago or earlier.
 Adding or dismissing a message removes it from the inbox and leaves a
 digital fingerprint on your device to prevent repeat suggestions.
 These actions leave the original email in Apple Mail.
 
-When you choose Review, Pin and Plot uses the selected emails to prepare
-a trip import. If you have turned on Private Cloud Compute, the selected
-email text can go to Apple for that step, before you decide what to add.
-Details you add to a trip follow that trip's iCloud and sharing settings.
+Preparing suggestions ahead of time never uses Private Cloud Compute. If
+you have turned it on, email text can go to Apple once you start a review,
+such as when you choose different emails, switch trips or correct
+something. This can happen before you decide what to add.
+
+Nothing is added to a trip until you confirm it. Details you add follow
+that trip's iCloud and sharing settings.
 
 ## Apple Intelligence and Optional Private Cloud Compute
 
@@ -135,7 +141,7 @@ Learn more about [Apple's Private Cloud Compute privacy protections](https://www
 
 Pin and Plot uses these Apple services to provide its features:
 
-- **Apple Maps:** searching for places, addresses, stations, and airports; Look Around; directions. Short Apple Maps links you paste are opened with Apple to find the place they point to. When you browse optional visit history, Apple Maps also resolves recorded coordinates into addresses, time zones and nearby-place choices.
+- **Apple Maps:** searching for places, addresses, stations, and airports; Look Around; directions. Short Apple Maps links you paste are opened with Apple to find the place they point to. When you browse optional visit history, Apple Maps also resolves recorded coordinates into addresses, time zones and nearby-place choices. When Pin and Plot prepares trips from your email, Apple Maps receives the names and addresses of the places in them.
 - **Apple Weather (WeatherKit):** forecasts for the places on your trip.
 - **iCloud (CloudKit):** sync and sharing.
 - **Private Cloud Compute:** optional Apple Intelligence processing after you enable it.
